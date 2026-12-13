@@ -25,6 +25,7 @@ zip -r "$OUTPUT_NAME" \
   vendor/ \
   docs/ \
   README.md \
+  README.zh-CN.md \
   -x "*.DS_Store" "*__pycache__*"
 
 echo "=========================================================="
