@@ -6,7 +6,11 @@
 [![Data source](https://img.shields.io/badge/Data-Destatis-005ea8)](https://www-genesis.destatis.de/)
 [![License: MIT](https://img.shields.io/badge/Code-MIT-yellow.svg)](LICENSE)
 
-A bilingual interactive dashboard built from local snapshots of Germany's Federal Statistical Office (Destatis) GENESIS-Online data. It supports exploration of cross-border migration, German-citizen emigration, state-level patterns, and naturalisation trends.
+**25 years of German migration, made readable.** An interactive dashboard that turns official Destatis GENESIS-Online tables into clear answers: who moves to and leaves Germany, how this differs for Germans, other EU citizens and non-EU citizens, which states and nationalities drive the numbers, and how naturalisation has changed.
+
+- **Visual:** time series, state-level views, nationality comparisons and a filterable data table, in English and Chinese, with light and dark themes.
+- **Precise:** every figure traces back to a named Destatis table; cross-border migration and naturalisation are kept apart, and preliminary values are flagged. A separate findings report tests a viral statistic against the public data.
+- **Built with:** a Python ETL pipeline, plain JavaScript and Apache ECharts, published on GitHub Pages and checked by automated data, i18n and interface tests.
 
 **Live dashboard:** <https://zubin-li.github.io/germany-migration-dashboard/>
 

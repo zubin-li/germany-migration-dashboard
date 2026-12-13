@@ -6,7 +6,11 @@
 [![数据来源](https://img.shields.io/badge/数据来源-Destatis-005ea8)](https://www-genesis.destatis.de/)
 [![License: MIT](https://img.shields.io/badge/代码许可-MIT-yellow.svg)](LICENSE)
 
-基于德国联邦统计局（Destatis）GENESIS-Online 数据快照构建的双语交互式仪表板，用于探索德国跨境迁移、德国公民外迁、联邦州分布和入籍趋势。
+**25 年德国移民数据，一目了然。** 这个交互式仪表板把德国联邦统计局（Destatis）GENESIS-Online 的官方数据表，变成清楚的回答：谁在迁入、谁在离开德国，德国公民、其他欧盟公民和非欧盟公民有什么不同，哪些联邦州和国籍在推动这些数字，入籍趋势又如何变化。
+
+- **可视化：** 时间序列、联邦州视图、国籍对比和可筛选的数据表，中英双语，支持浅色与深色主题。
+- **精确：** 每个数字都能追溯到具体的 Destatis 数据表；跨境迁移与入籍严格分开，初步数据单独标注。另有一份独立的发现报告，用公开数据检验一条网络热传的统计说法。
+- **技术：** Python ETL 数据管线、原生 JavaScript 与 Apache ECharts，部署在 GitHub Pages，并有数据、多语言和界面的自动化测试。
 
 **在线仪表板：** <https://zubin-li.github.io/germany-migration-dashboard/>
 
